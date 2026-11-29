@@ -410,7 +410,11 @@
         @media (min-width: 769px) { .swipe-hint { display: none; } }
         :focus-visible { outline: 2px solid #2E7D32; outline-offset: 2px; }
         @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
-        .lightbox-dialog { border: none; padding: 0; max-width: min(96vw, 1100px); background: transparent; }
+        .lightbox-dialog {
+            border: none; padding: 0; max-width: min(96vw, 1100px); background: transparent;
+            margin: auto; position: fixed; inset: 0; width: fit-content; height: fit-content;
+            max-height: 90vh;
+        }
         .lightbox-dialog::backdrop { background: rgba(0,0,0,.85); }
         .lightbox-dialog img { display: block; width: 100%; height: auto; max-height: 90vh; object-fit: contain; border-radius: 8px; }
         .lightbox-close { position: absolute; top: .5rem; right: .5rem; background: #fff; border: none; border-radius: 999px; width: 40px; height: 40px; font-size: 1.25rem; cursor: pointer; z-index: 2; }
@@ -460,6 +464,14 @@
             .hero.hero-cr1 .hero-img { object-position: 50% 60%; }
             .hero.hero-laser .hero-img { object-position: 50% 50%; }
             .hero.hero-laser .hero-image-label { top: 12px; }
+        }
+
+    
+        @media (max-width: 768px) {
+            /* Keep next section heading fully below sticky bar at scroll 0 */
+            .hero.hero-service .hero-content {
+                padding-bottom: calc(1.5rem + 56px + env(safe-area-inset-bottom, 0px) + 2.5rem);
+            }
         }
 
     </style>
@@ -512,7 +524,7 @@
 
     
 <main id="main">
-<section class="hero hero-t1">
+<section class="hero hero-t1 hero-service">
         <img class="hero-img" src="/images/hero/T1-1200.webp"
              srcset="/images/hero/T1-640.webp 640w, /images/hero/T1-800.webp 800w, /images/hero/T1-1200.webp 1200w, /images/T1.webp 1600w"
              sizes="100vw" width="1600" height="778" alt="Hardwood posts with butted pine palings, sleepers and capping"

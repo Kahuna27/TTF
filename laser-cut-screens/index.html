@@ -22,7 +22,7 @@
       @font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:swap;src:url("/fonts/inter-latin-700-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
     </style>
 
-    <link rel="preload" as="image" href="/laser-cut-screens/hero/01-800.webp" imagesrcset="/laser-cut-screens/hero/01-800.webp 800w, /laser-cut-screens/hero/01-1200.webp 1200w, /laser-cut-screens/01-front-fence-infill.webp 1280w" imagesizes="100vw" fetchpriority="high">
+    <link rel="preload" as="image" href="/laser-cut-screens/hero/01-640.webp" imagesrcset="/laser-cut-screens/hero/01-640.webp 640w, /laser-cut-screens/hero/01-800.webp 800w, /laser-cut-screens/hero/01-1200.webp 1200w" imagesizes="100vw" fetchpriority="high">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Timbertop Fencing">
     <meta property="og:locale" content="en_AU">
@@ -411,7 +411,11 @@
         @media (min-width: 769px) { .swipe-hint { display: none; } }
         :focus-visible { outline: 2px solid #2E7D32; outline-offset: 2px; }
         @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
-        .lightbox-dialog { border: none; padding: 0; max-width: min(96vw, 1100px); background: transparent; }
+        .lightbox-dialog {
+            border: none; padding: 0; max-width: min(96vw, 1100px); background: transparent;
+            margin: auto; position: fixed; inset: 0; width: fit-content; height: fit-content;
+            max-height: 90vh;
+        }
         .lightbox-dialog::backdrop { background: rgba(0,0,0,.85); }
         .lightbox-dialog img { display: block; width: 100%; height: auto; max-height: 90vh; object-fit: contain; border-radius: 8px; }
         .lightbox-close { position: absolute; top: .5rem; right: .5rem; background: #fff; border: none; border-radius: 999px; width: 40px; height: 40px; font-size: 1.25rem; cursor: pointer; z-index: 2; }
@@ -461,6 +465,14 @@
             .hero.hero-cr1 .hero-img { object-position: 50% 60%; }
             .hero.hero-laser .hero-img { object-position: 50% 50%; }
             .hero.hero-laser .hero-image-label { top: 12px; }
+        }
+
+    
+        @media (max-width: 768px) {
+            /* Keep next section heading fully below sticky bar at scroll 0 */
+            .hero.hero-service .hero-content {
+                padding-bottom: calc(1.5rem + 56px + env(safe-area-inset-bottom, 0px) + 2.5rem);
+            }
         }
 
     </style>
@@ -513,10 +525,10 @@
 
     
 <main id="main">
-<section class="hero hero-laser">
+<section class="hero hero-laser hero-service">
         <img class="hero-img" src="/laser-cut-screens/hero/01-1200.webp"
-             srcset="/laser-cut-screens/hero/01-800.webp 800w, /laser-cut-screens/hero/01-1200.webp 1200w, /laser-cut-screens/01-front-fence-infill.webp 1280w"
-             sizes="100vw" width="1280" height="720" alt="Design inspiration: laser cut screen front fence in dark posts at a Queensland home."
+             srcset="/laser-cut-screens/hero/01-640.webp 640w, /laser-cut-screens/hero/01-800.webp 800w, /laser-cut-screens/hero/01-1200.webp 1200w"
+             sizes="100vw" width="747" height="560" alt="Design inspiration: laser cut screen front fence in dark posts at a Queensland home."
              fetchpriority="high" decoding="async">
         <p class="hero-image-label">Design inspiration</p>
         <div class="hero-content">
