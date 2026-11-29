@@ -130,13 +130,19 @@ function handleFormSubmit(event) {
     submitButton.textContent = 'Sending...';
   }
   
+  // Remove any existing error messages
+  const existingError = form.querySelector('.form-error-message');
+  if (existingError) {
+    existingError.remove();
+  }
+  
   const formData = new FormData(form);
   
   const userData = {
     name: formData.get('name') || '',
     phone: formData.get('phone') || '',
     email: formData.get('email') || '',
-    address: formData.get('address') || ''
+    suburb: formData.get('suburb') || ''
   };
   
   fetch(form.action, {
@@ -149,7 +155,7 @@ function handleFormSubmit(event) {
   .then(function(response) {
     if (response.ok) {
       const enhancedData = prepareEnhancedConversionData(userData);
-      const nextUrl = formData.get('_next') || '/thank-you';
+      const nextUrl = '/thank-you';
       
       fireConversion(CONVERSION_CONFIG.FORM_CONVERSION_LABEL, enhancedData, function() {
         window.location.href = nextUrl;
@@ -157,6 +163,8 @@ function handleFormSubmit(event) {
     } else {
       return response.json().then(function(data) {
         throw new Error(data.error || 'Form submission failed');
+      }).catch(function() {
+        throw new Error('Form submission failed');
       });
     }
   })
@@ -168,16 +176,23 @@ function handleFormSubmit(event) {
       submitButton.textContent = originalButtonText;
     }
     
-    let errorDiv = form.querySelector('.form-error-message');
-    if (!errorDiv) {
-      errorDiv = document.createElement('div');
-      errorDiv.className = 'form-error-message';
-      errorDiv.style.cssText = 'color: #e74c3c; background: #fee; padding: 1rem; border-radius: 8px; margin-top: 1rem; border-left: 4px solid #e74c3c;';
-      form.appendChild(errorDiv);
+    const errorDiv = document.createElement('div');
+    errorDiv.className = 'form-error-message';
+    errorDiv.style.cssText = 'color: #e74c3c; background: #fee; padding: 1rem; border-radius: 8px; margin-top: 1rem; border-left: 4px solid #e74c3c;';
+    errorDiv.textContent = 'Sorry, there was an error submitting your form. Please call us directly at 0402 346 481.';
+    
+    const submitButtonParent = submitButton ? submitButton.parentElement : form;
+    if (submitButton && submitButton.nextSibling) {
+      submitButtonParent.insertBefore(errorDiv, submitButton.nextSibling);
+    } else {
+      submitButtonParent.appendChild(errorDiv);
     }
-    errorDiv.textContent = 'Sorry, there was an error submitting your form. Please try again or call us directly at 0402 346 481.';
   });
 }
+
+// Export functions for external use
+window.prepareEnhancedConversionData = prepareEnhancedConversionData;
+window.fireConversion = fireConversion;
 
 /**
  * Initialize phone tap (tel:) conversion tracking
