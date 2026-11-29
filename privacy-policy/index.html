@@ -3,7 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Timbertop Fencing by Chris</title>
+    <title>Privacy Policy | Timbertop Fencing</title>
+    <meta name="description" content="Privacy policy for Timbertop Fencing website and services.">
+    <link rel="canonical" href="https://www.timbertopfencing.com.au/privacy-policy">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17717686162"></script>
     <script>
@@ -12,7 +14,7 @@
       gtag('js', new Date());
       gtag('config', 'AW-17717686162');
     </script>
-    <link rel="icon" type="image/png" href="/images/favicon.png">
+    <link rel="icon" href="/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -394,6 +396,40 @@
                 padding-left: 1.5rem;
             }
         }
+    
+        /* Mobile Call Button */
+        .mobile-call-button {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            padding: 1rem 1.5rem;
+            background: var(--accent-green);
+            color: var(--light);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            box-shadow: 0 4px 15px rgba(76, 175, 80, 0.4);
+            z-index: 999;
+            transition: all 0.3s ease;
+        }
+
+        .mobile-call-button:hover {
+            background: #45a049;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(76, 175, 80, 0.5);
+        }
+
+        .mobile-call-button i {
+            margin-right: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-call-button {
+                display: inline-block;
+            }
+        }
     </style>
 </head>
 <body>
@@ -580,14 +616,15 @@
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2025 Timbertop Fencing. Owned & Operated by Chris.</p>
-        <p style="margin-top: 0.5rem; font-size: 0.9rem;"><i class="fas fa-map-marker-alt"></i> Based on the Sunshine Coast | Servicing the Sunshine Coast Region</p>
+        <p>&copy; 2026 Timbertop Fencing. Owned & Operated by Chris.</p>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem;"><i class="fas fa-map-marker-alt"></i> Servicing the Sunshine Coast and hinterland</p>
         <div style="margin-top: 1rem;">
             <a href="/">Home</a>
             <a href="/colorbond-fencing">Colorbond</a>
             <a href="/timber-fencing">Timber</a>
             <a href="/aluminium-fencing">Aluminium</a>
             <a href="/retaining-walls">Retaining Walls</a>
+            <a href="/laser-cut-screens">Laser Cut Screens</a>
             <span style="margin: 0 0.5rem;">|</span>
             <a href="/privacy-policy">Privacy Policy</a>
         </div>

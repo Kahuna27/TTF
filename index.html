@@ -3,7 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Timbertop Fencing - Expert Fencing Solutions by Chris</title>
+    <title>Colorbond, Timber & Aluminium Fencing Sunshine Coast | Timbertop Fencing</title>
+    <meta name="description" content="Professional fencing on the Sunshine Coast and hinterland. Colorbond, timber, aluminium fencing, retaining walls and laser cut screens. Free quotes.">
+    <link rel="canonical" href="https://www.timbertopfencing.com.au/">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17717686162"></script>
     <script>
@@ -12,7 +14,7 @@
       gtag('js', new Date());
       gtag('config', 'AW-17717686162');
     </script>
-    <link rel="icon" type="image/png" href="/images/favicon.png">
+    <link rel="icon" href="/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -283,7 +285,7 @@
         /* Hero Section */
         .hero {
             height: 100vh;
-            background: linear-gradient(rgba(10, 10, 10, 0.6), rgba(10, 10, 10, 0.6)), url('images/C1.jpg') center/cover no-repeat;
+            background: linear-gradient(rgba(10, 10, 10, 0.6), rgba(10, 10, 10, 0.6)), url('/images/C1.webp') center/cover no-repeat;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -561,6 +563,7 @@
         }
 
         .form-group input,
+        .form-group select,
         .form-group textarea {
             width: 100%;
             padding: 0.875rem;
@@ -572,6 +575,7 @@
         }
 
         .form-group input:focus,
+        .form-group select:focus,
         .form-group textarea:focus {
             outline: none;
             border-color: var(--primary-blue);
@@ -711,6 +715,40 @@
                 grid-template-columns: repeat(3, 1fr);
             }
         }
+
+        /* Mobile Call Button */
+        .mobile-call-button {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            padding: 1rem 1.5rem;
+            background: var(--accent-green);
+            color: var(--light);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            box-shadow: 0 4px 15px rgba(76, 175, 80, 0.4);
+            z-index: 999;
+            transition: all 0.3s ease;
+        }
+
+        .mobile-call-button:hover {
+            background: #45a049;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(76, 175, 80, 0.5);
+        }
+
+        .mobile-call-button i {
+            margin-right: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-call-button {
+                display: inline-block;
+            }
+        }
     </style>
 </head>
 <body>
@@ -718,7 +756,7 @@
     <header>
         <div class="header-container">
             <a href="/">
-                <img src="images/Logocb2.png" alt="Timbertop Fencing Logo" class="header-logo">
+                <img src="/images/logocb2.png" alt="Timbertop Fencing Logo" class="header-logo">
             </a>
             <nav class="nav-menu">
                 <ul class="nav-links">
@@ -740,7 +778,7 @@
     <div class="drawer-overlay" id="drawerOverlay"></div>
     <div class="mobile-drawer" id="mobileDrawer">
         <div class="drawer-header">
-            <img src="images/logocb2.png" alt="Timbertop Fencing Logo" class="drawer-logo">
+            <img src="/images/logocb2.png" alt="Timbertop Fencing Logo" class="drawer-logo">
             <button class="drawer-close" aria-label="Close menu">
                 <i class="fas fa-times"></i>
             </button>
@@ -755,11 +793,14 @@
         <a href="#contact" class="drawer-cta">Get Quote</a>
     </div>
 
+    <!-- Mobile Call Button -->
+    <a href="tel:0402346481" class="mobile-call-button"><i class="fas fa-phone"></i> Call</a>
+
     <!-- Hero Section -->
     <section class="hero">
         <div class="hero-content">
             <h1>Secure Your Space with Timbertop Fencing</h1>
-            <p>Expert Colorbond, Aluminium, Timber & Retaining Walls – Built to Last by Chris</p>
+            <p>Expert Colorbond, Aluminium, Timber & Retaining Walls on the Sunshine Coast and hinterland</p>
             <a href="#contact" class="cta-button">Get Your Free Quote Today</a>
         </div>
     </section>
@@ -772,33 +813,41 @@
                 <a href="/colorbond-fencing" class="service-card-link">
                     <div class="service-card">
                         <i class="fas fa-shield-alt service-icon"></i>
-                        <img src="images/C1.jpg" alt="Colorbond Fencing" class="service-image">
+                        <img src="/images/C1.webp" alt="Colorbond Fencing" class="service-image" width="1600" height="778" loading="lazy" decoding="async">
                         <h3>Colorbond Fencing</h3>
-                        <p>Durable, low-maintenance Colorbond fencing solutions that provide security and style for your property.</p>
+                        <p>Durable, low-maintenance fencing for the Sunshine Coast and hinterland.</p>
                     </div>
                 </a>
                 <a href="/aluminium-fencing" class="service-card-link">
                     <div class="service-card">
                         <i class="fas fa-building service-icon"></i>
-                        <img src="images/A1.jpg" alt="Aluminium Fencing" class="service-image">
+                        <img src="/images/A1.webp" alt="Aluminium Fencing" class="service-image" width="1600" height="778" loading="lazy" decoding="async">
                         <h3>Aluminium & Specialty Fencing</h3>
-                        <p>Lightweight yet strong aluminium fencing options perfect for modern homes and commercial properties.</p>
+                        <p>Lightweight yet strong aluminium fencing.</p>
                     </div>
                 </a>
                 <a href="/timber-fencing" class="service-card-link">
                     <div class="service-card">
                         <i class="fas fa-tree service-icon"></i>
-                        <img src="images/T1.jpg" alt="Timber Fencing" class="service-image">
+                        <img src="/images/T1.webp" alt="Timber Fencing" class="service-image" width="1600" height="778" loading="lazy" decoding="async">
                         <h3>Timber Fencing</h3>
-                        <p>Classic timber fencing that adds natural beauty and warmth to your outdoor space with expert craftsmanship.</p>
+                        <p>Classic timber fencing with expert craftsmanship.</p>
                     </div>
                 </a>
                 <a href="/retaining-walls" class="service-card-link">
                     <div class="service-card">
                         <i class="fas fa-layer-group service-icon"></i>
-                        <img src="images/CR1.jpg" alt="Retaining Walls" class="service-image">
+                        <img src="/images/CR1.webp" alt="Retaining Walls" class="service-image" width="1600" height="901" loading="lazy" decoding="async">
                         <h3>Retaining Walls & Concrete Sleepers</h3>
-                        <p>Professional retaining wall construction to manage slopes and create usable space in your landscape.</p>
+                        <p>Professional retaining wall construction.</p>
+                    </div>
+                </a>
+                <a href="/laser-cut-screens" class="service-card-link">
+                    <div class="service-card">
+                        <i class="fas fa-th service-icon"></i>
+                        <img src="/laser-cut-screens/01-front-fence-infill.webp" alt="Laser Cut Screens" class="service-image" width="1280" height="720" loading="lazy" decoding="async">
+                        <h3>Laser Cut Screens</h3>
+                        <p>Decorative laser cut screens for privacy and style.</p>
                     </div>
                 </a>
             </div>
@@ -811,55 +860,55 @@
             <h2 class="section-title">Our Work</h2>
             <div class="gallery-grid">
                 <div class="gallery-item">
-                    <img src="images/C1.jpg" alt="Colorbond Installation">
+                    <img src="/images/C1.webp" alt="Colorbond Installation" width="1600" height="778" loading="lazy" decoding="async">
                     <div class="gallery-overlay">
                         <span>Colorbond Fencing with Stained Pine Sleepers</span>
                     </div>
                 </div>
                 <div class="gallery-item">
-                    <img src="images/C2.jpg" alt="Colorbond Fencing">
+                    <img src="/images/C2.webp" alt="Colorbond Fencing" width="1600" height="901" loading="lazy" decoding="async">
                     <div class="gallery-overlay">
                         <span>Colorbond Fencing with Hardwood Posts and Sleepers</span>
                     </div>
                 </div>
                 <div class="gallery-item">
-                    <img src="images/C3.jpg" alt="Colorbond Project">
+                    <img src="/images/C3.webp" alt="Colorbond Project" width="1600" height="778" loading="lazy" decoding="async">
                     <div class="gallery-overlay">
                         <span>Colorbond Fencing with Hardwood Posts and Sleepers</span>
                     </div>
                 </div>
                 <div class="gallery-item">
-                    <img src="images/A1.jpg" alt="Aluminium Fencing">
+                    <img src="/images/A1.webp" alt="Aluminium Fencing" width="1600" height="778" loading="lazy" decoding="async">
                     <div class="gallery-overlay">
                         <span>Aluminium Fence & Gate with Hardwood Posts</span>
                     </div>
                 </div>
                 <div class="gallery-item">
-                    <img src="images/A2.jpg" alt="Aluminium Fencing">
+                    <img src="/images/A2.webp" alt="Aluminium Fencing" width="1600" height="778" loading="lazy" decoding="async">
                     <div class="gallery-overlay">
                         <span>Aluminium fleur-de-lis Fencing</span>
                     </div>
                 </div>
                 <div class="gallery-item">
-                    <img src="images/T1.jpg" alt="Timber Fencing">
+                    <img src="/images/T1.webp" alt="Timber Fencing" width="1600" height="778" loading="lazy" decoding="async">
                     <div class="gallery-overlay">
                         <span>Exposed Hardwood Posts with Butted Pine Palings, Sleepers and Capping</span>
                     </div>
                 </div>
                 <div class="gallery-item">
-                    <img src="images/T2.jpg" alt="Timber Fencing">
+                    <img src="/images/T2.webp" alt="Timber Fencing" width="1600" height="778" loading="lazy" decoding="async">
                     <div class="gallery-overlay">
-                        <span>Specialty Timber Fencing - Hardwood Sleepers and Posts, Alternate Hardwood Palings and Pine Battens </span>
+                        <span>Specialty Timber Fencing - Hardwood Sleepers and Posts, Alternate Hardwood Palings and Pine Battens</span>
                     </div>
                 </div>
                 <div class="gallery-item">
-                    <img src="images/CR1.jpg" alt="Retaining Wall">
+                    <img src="/images/CR1.webp" alt="Retaining Wall" width="1600" height="901" loading="lazy" decoding="async">
                     <div class="gallery-overlay">
                         <span>Concrete Retaining Wall with Colorbond Fence</span>
                     </div>
                 </div>
                 <div class="gallery-item">
-                    <img src="images/HR1.jpg" alt="Retaining Wall">
+                    <img src="/images/HR1.webp" alt="Retaining Wall" width="1600" height="778" loading="lazy" decoding="async">
                     <div class="gallery-overlay">
                         <span>Aluminium Slat Fencing with Hardwood Retaining Wall</span>
                     </div>
@@ -868,23 +917,10 @@
         </div>
     </section>
 
-    <!-- Testimonial Section -->
-    <section class="testimonial">
-        <div class="container">
-            <div class="testimonial-content">
-                <i class="fas fa-quote-left"></i>
-                <blockquote>
-                    Chris and the team transformed our backyard with a beautiful Colorbond fence. The quality of work was exceptional, and they completed the job on time and within budget. Highly recommend Timbertop Fencing!
-                </blockquote>
-                <cite>– Sarah M.</cite>
-            </div>
-        </div>
-    </section>
-
     <!-- Service Area Heading -->
       <section class="service-area-heading">
           <div class="container">
-              <h2>Servicing the Sunshine Coast and Surrounding Areas</h2>
+              <h2>Servicing the Sunshine Coast and hinterland</h2>
           </div>
       </section>
 
@@ -901,7 +937,7 @@
         <div class="container">
             <h2 class="section-title">Get Your Free Quote</h2>
             <form class="contact-form" action="https://formspree.io/f/movyakvq" method="POST">
-                <input type="hidden" name="_next" value="/thank-you">
+                <input type="hidden" name="_subject" value="Website Quote Request">
                 <div class="form-group">
                     <label for="name">Name <span class="required">*</span></label>
                     <input type="text" id="name" name="name" required>
@@ -911,18 +947,62 @@
                     <input type="tel" id="phone" name="phone" required>
                 </div>
                 <div class="form-group">
+                    <label for="suburb">Suburb <span class="required">*</span></label>
+                    <input type="text" id="suburb" name="suburb" required>
+                </div>
+                <div class="form-group">
+                    <label for="fence-type">Fence type <span class="required">*</span></label>
+                    <select id="fence-type" name="fence-type" required>
+                        <option value="">Select...</option>
+                        <option value="Colorbond">Colorbond</option>
+                        <option value="Timber">Timber</option>
+                        <option value="Aluminium">Aluminium</option>
+                        <option value="Laser cut screens">Laser cut screens</option>
+                        <option value="Retaining wall">Retaining wall</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="length">Approximate length in metres <span class="required">*</span></label>
+                    <input type="number" id="length" name="length" required min="0" step="0.1">
+                </div>
+                <div class="form-group">
+                    <label for="height">Height <span class="required">*</span></label>
+                    <select id="height" name="height" required>
+                        <option value="">Select...</option>
+                        <option value="1.2m">1.2m</option>
+                        <option value="1.5m">1.5m</option>
+                        <option value="1.8m">1.8m</option>
+                        <option value="2.1m">2.1m</option>
+                        <option value="Not sure">Not sure</option>
+                    </select>
+                </div>
+                <div class="form-group">
                     <label for="email">Email</label>
                     <input type="email" id="email" name="email">
                 </div>
                 <div class="form-group">
-                    <label for="address">Address</label>
-                    <input type="text" id="address" name="address">
+                    <label for="gate">Gate(s)</label>
+                    <select id="gate" name="gate">
+                        <option value="">Select...</option>
+                        <option value="Yes">Yes</option>
+                        <option value="No">No</option>
+                    </select>
                 </div>
                 <div class="form-group">
-                    <label for="message">Message <span class="required">*</span></label>
-                    <textarea id="message" name="message" required></textarea>
+                    <label for="old-fence-removal">Old fence removal</label>
+                    <select id="old-fence-removal" name="old-fence-removal">
+                        <option value="">Select...</option>
+                        <option value="Yes">Yes</option>
+                        <option value="No">No</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="notes">Notes</label>
+                    <textarea id="notes" name="notes"></textarea>
                 </div>
                 <button type="submit" class="submit-button">Send Message</button>
+                <p style="margin-top: 1rem; font-size: 0.9rem; color: #555;">Got photos of the fence line? Text them to <a href="sms:0402346481" style="color: var(--primary-blue);">0402 346 481</a>.</p>
                 <div class="form-notice">
                     We use your details to reply to your enquiry and prepare your quote. Our form provider, Formspree, stores them in the USA, and we share a scrambled (hashed) copy of your contact details with Google to measure how our ads perform. See our <a href="/privacy-policy">Privacy Policy</a>.
                 </div>
@@ -932,8 +1012,8 @@
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2025 Timbertop Fencing. Owned & Operated by Chris.</p>
-        <p style="margin-top: 0.5rem; font-size: 0.9rem;"><i class="fas fa-map-marker-alt"></i> Based on the Sunshine Coast | Servicing the Sunshine Coast Region</p>
+        <p>&copy; 2026 Timbertop Fencing. Owned & Operated by Chris.</p>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem;"><i class="fas fa-map-marker-alt"></i> Servicing the Sunshine Coast and hinterland</p>
         <div style="margin-top: 1rem;">
             <a href="/" style="color: var(--light); text-decoration: none; margin: 0 1rem;">Home</a>
             <a href="/colorbond-fencing" style="color: var(--light); text-decoration: none; margin: 0 1rem;">Colorbond</a>

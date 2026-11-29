@@ -1,0 +1,71 @@
+<form class="contact-form" action="https://formspree.io/f/movyakvq" method="POST">
+    <input type="hidden" name="_subject" value="SUBJECT_PLACEHOLDER">
+    <div class="form-group">
+        <label for="name">Name <span class="required">*</span></label>
+        <input type="text" id="name" name="name" required>
+    </div>
+    <div class="form-group">
+        <label for="phone">Phone <span class="required">*</span></label>
+        <input type="tel" id="phone" name="phone" required>
+    </div>
+    <div class="form-group">
+        <label for="suburb">Suburb <span class="required">*</span></label>
+        <input type="text" id="suburb" name="suburb" required>
+    </div>
+    <div class="form-group">
+        <label for="fence-type">Fence type <span class="required">*</span></label>
+        <select id="fence-type" name="fence-type" required>
+            <option value="">Select...</option>
+            <option value="Colorbond">Colorbond</option>
+            <option value="Timber">Timber</option>
+            <option value="Aluminium">Aluminium</option>
+            <option value="Laser cut screens">Laser cut screens</option>
+            <option value="Retaining wall">Retaining wall</option>
+            <option value="Other">Other</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="length">Approximate length in metres <span class="required">*</span></label>
+        <input type="number" id="length" name="length" required min="0" step="0.1">
+    </div>
+    <div class="form-group">
+        <label for="height">Height <span class="required">*</span></label>
+        <select id="height" name="height" required>
+            <option value="">Select...</option>
+            <option value="1.2m">1.2m</option>
+            <option value="1.5m">1.5m</option>
+            <option value="1.8m">1.8m</option>
+            <option value="2.1m">2.1m</option>
+            <option value="Not sure">Not sure</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+    </div>
+    <div class="form-group">
+        <label for="gate">Gate(s)</label>
+        <select id="gate" name="gate">
+            <option value="">Select...</option>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="old-fence-removal">Old fence removal</label>
+        <select id="old-fence-removal" name="old-fence-removal">
+            <option value="">Select...</option>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="notes">Notes</label>
+        <textarea id="notes" name="notes"></textarea>
+    </div>
+    <button type="submit" class="submit-button">Send Message</button>
+    <p style="margin-top: 1rem; font-size: 0.9rem; color: #555;">Got photos of the fence line? Text them to <a href="sms:0402346481" style="color: var(--primary-blue);">0402 346 481</a>.</p>
+    <div class="form-notice">
+        We use your details to reply to your enquiry and prepare your quote. Our form provider, Formspree, stores them in the USA, and we share a scrambled (hashed) copy of your contact details with Google to measure how our ads perform. See our <a href="/privacy-policy">Privacy Policy</a>.
+    </div>
+</form>

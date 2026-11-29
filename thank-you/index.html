@@ -3,7 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thank You - Timbertop Fencing by Chris</title>
+    <title>Thank You | Timbertop Fencing</title>
+    <meta name="robots" content="noindex">
+    <meta name="description" content="Thank you for your enquiry. We'll be in touch soon.">
+    <link rel="canonical" href="https://www.timbertopfencing.com.au/thank-you">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17717686162"></script>
     <script>
@@ -36,15 +39,252 @@
             line-height: 1.6;
             color: var(--dark);
             overflow-x: hidden;
-            background: #f8f9fa;
+        }
+
+        /* Header */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 1rem 2rem;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header-logo {
+            height: 50px;
+            width: auto;
+            transition: transform 0.3s ease;
+        }
+
+        .header-logo:hover {
+            transform: scale(1.05);
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-links a {
+            color: var(--dark);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-green);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-green);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .header-cta {
+            padding: 0.75rem 1.5rem;
+            background: var(--accent-green);
+            color: var(--light);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 10px rgba(76, 175, 80, 0.3);
+        }
+
+        .header-cta:hover {
+            background: #45a049;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(76, 175, 80, 0.4);
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--dark);
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 0.5rem;
+            transition: color 0.3s ease;
+        }
+
+        .menu-toggle:hover {
+            color: var(--accent-green);
+        }
+
+        .mobile-drawer {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 280px;
+            height: 100vh;
+            background: rgba(10, 10, 10, 0.98);
+            z-index: 1001;
+            transition: right 0.3s ease;
+            padding: 2rem;
+            box-shadow: -2px 0 10px rgba(0, 0, 0, 0.3);
+            overflow-y: auto;
+        }
+
+        .mobile-drawer.active {
+            right: 0;
+        }
+
+        .drawer-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .drawer-logo {
+            height: 40px;
+            width: auto;
+        }
+
+        .drawer-close {
+            background: none;
+            border: none;
+            color: var(--light);
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 0.5rem;
+            transition: color 0.3s ease;
+        }
+
+        .drawer-close:hover {
+            color: var(--accent-green);
+        }
+
+        .drawer-links {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .drawer-links li {
+            margin-bottom: 1rem;
+        }
+
+        .drawer-links a {
+            color: var(--light);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.1rem;
+            display: block;
+            padding: 0.75rem 0;
+            transition: color 0.3s ease;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .drawer-links a:hover {
+            color: var(--accent-green);
+        }
+
+        .drawer-cta {
+            margin-top: 2rem;
+            padding: 1rem;
+            background: var(--accent-green);
+            color: var(--light);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            text-align: center;
+            display: block;
+            transition: all 0.3s ease;
+        }
+
+        .drawer-cta:hover {
+            background: #45a049;
+        }
+
+        .drawer-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 1000;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+        }
+
+        .drawer-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                gap: 1rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .header-cta {
+                display: none;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .header-container {
+                padding: 0;
+            }
+
+            header {
+                padding: 1rem;
+            }
         }
 
         .thank-you-container {
-            min-height: 100vh;
+            min-height: calc(100vh - 100px);
             display: flex;
             align-items: center;
             justify-content: center;
             padding: 2rem;
+            padding-top: 120px;
         }
 
         .thank-you-content {
@@ -129,24 +369,66 @@
     </style>
 </head>
 <body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="/">
+                <img src="/images/logocb2.png" alt="Timbertop Fencing Logo" class="header-logo">
+            </a>
+            <nav class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="/colorbond-fencing">Colorbond</a></li>
+                    <li><a href="/aluminium-fencing">Aluminium</a></li>
+                    <li><a href="/timber-fencing">Timber</a></li>
+                    <li><a href="/retaining-walls">Retaining Walls</a></li>
+                    <li><a href="/laser-cut-screens">Laser Cut Screens</a></li>
+                </ul>
+                <a href="/" class="header-cta">Home</a>
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Menu -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-header">
+            <img src="/images/logocb2.png" alt="Timbertop Fencing Logo" class="drawer-logo">
+            <button class="drawer-close" aria-label="Close menu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="drawer-links">
+            <li><a href="/colorbond-fencing">Colorbond</a></li>
+            <li><a href="/aluminium-fencing">Aluminium</a></li>
+            <li><a href="/timber-fencing">Timber</a></li>
+            <li><a href="/retaining-walls">Retaining Walls</a></li>
+            <li><a href="/laser-cut-screens">Laser Cut Screens</a></li>
+        </ul>
+        <a href="/" class="drawer-cta">Home</a>
+    </div>
+
     <div class="thank-you-container">
         <div class="thank-you-content">
             <i class="fas fa-check-circle thank-you-icon"></i>
             <h1>Thank You!</h1>
-            <p>Your message has been received successfully. We'll get back to you as soon as possible.</p>
+            <p>Thanks for your enquiry. If you've sent the length, fence type and a photo, I'll come back with a provisional quote within 1 business day. Cheers, Chris – Timbertop Fencing.</p>
             <a href="/" class="home-button">Return to Home</a>
         </div>
     </div>
 
     <footer>
-        <p>&copy; 2025 Timbertop Fencing. Owned & Operated by Chris.</p>
-        <p style="margin-top: 0.5rem; font-size: 0.9rem;"><i class="fas fa-map-marker-alt"></i> Based on the Sunshine Coast | Servicing the Sunshine Coast Region</p>
+        <p>&copy; 2026 Timbertop Fencing. Owned & Operated by Chris.</p>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem;"><i class="fas fa-map-marker-alt"></i> Servicing the Sunshine Coast and hinterland</p>
         <div style="margin-top: 1rem;">
             <a href="/">Home</a>
             <a href="/colorbond-fencing">Colorbond</a>
             <a href="/timber-fencing">Timber</a>
             <a href="/aluminium-fencing">Aluminium</a>
             <a href="/retaining-walls">Retaining Walls</a>
+            <a href="/laser-cut-screens">Laser Cut Screens</a>
             <span style="margin: 0 0.5rem;">|</span>
             <a href="/privacy-policy">Privacy Policy</a>
         </div>
@@ -154,6 +436,43 @@
 
     <!-- Conversion Tracking -->
     <script src="/conversion-tracking.js"></script>
+
+    <script>
+        // Mobile Drawer Menu Functionality
+        const menuToggle = document.querySelector('.menu-toggle');
+        const drawer = document.getElementById('mobileDrawer');
+        const drawerClose = document.querySelector('.drawer-close');
+        const drawerOverlay = document.getElementById('drawerOverlay');
+        const drawerLinks = document.querySelectorAll('.drawer-links a, .drawer-cta');
+
+        function openDrawer() {
+            drawer.classList.add('active');
+            drawerOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeDrawer() {
+            drawer.classList.remove('active');
+            drawerOverlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        if (menuToggle) {
+            menuToggle.addEventListener('click', openDrawer);
+        }
+        if (drawerClose) {
+            drawerClose.addEventListener('click', closeDrawer);
+        }
+        if (drawerOverlay) {
+            drawerOverlay.addEventListener('click', closeDrawer);
+        }
+
+        drawerLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                closeDrawer();
+            });
+        });
+    </script>
 </body>
 </html>
 
