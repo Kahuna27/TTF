@@ -366,6 +366,40 @@
         .thank-you-content {
             animation: fadeInUp 0.8s ease-out;
         }
+
+        /* Mobile Call Button */
+        .mobile-call-button {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            padding: 1rem 1.5rem;
+            background: var(--accent-green);
+            color: var(--light);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            box-shadow: 0 4px 15px rgba(76, 175, 80, 0.4);
+            z-index: 999;
+            transition: all 0.3s ease;
+        }
+
+        .mobile-call-button:hover {
+            background: #45a049;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(76, 175, 80, 0.5);
+        }
+
+        .mobile-call-button i {
+            margin-right: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-call-button {
+                display: inline-block;
+            }
+        }
     </style>
 </head>
 <body>
@@ -409,6 +443,9 @@
         </ul>
         <a href="/" class="drawer-cta">Home</a>
     </div>
+
+    <!-- Mobile Call Button -->
+    <a href="tel:0402346481" class="mobile-call-button"><i class="fas fa-phone"></i> Call</a>
 
     <div class="thank-you-container">
         <div class="thank-you-content">

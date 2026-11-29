@@ -307,17 +307,18 @@
             animation: fadeInUp 1s ease-out;
         }
 
-        .hero-eyebrow {
+        .hero-image-label {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
             font-size: 0.85rem;
-            font-weight: 600;
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
             color: rgba(255, 255, 255, 0.9);
-            margin-bottom: 0.75rem;
-            background: rgba(10, 10, 10, 0.5);
+            font-style: italic;
+            line-height: 1.4;
+            z-index: 10;
+            background: rgba(10, 10, 10, 0.6);
             padding: 0.5rem 1rem;
             border-radius: 4px;
-            display: inline-block;
         }
 
         .hero h1 {
@@ -927,14 +928,14 @@
     <!-- Hero Section -->
     <section class="hero" role="img" aria-label="Design inspiration: laser cut screen front fence in dark posts at a Queensland home.">
         <div class="hero-content">
-            <div class="hero-eyebrow">Sunshine Coast and hinterland</div>
             <h1>Laser cut screens</h1>
-            <p>Laser cut screen fences, fence-line gates and wall-mounted screens</p>
+            <p>Laser cut screen fences, fence-line gates and wall-mounted screens on the Sunshine Coast and hinterland</p>
             <div class="hero-ctas">
                 <a href="#contact" class="cta-button">Get Your Free Quote</a>
                 <a href="tel:0402346481" class="cta-button secondary">Call 0402 346 481</a>
             </div>
         </div>
+        <p class="hero-image-label">Design inspiration</p>
     </section>
 
     <!-- Intro Section -->
