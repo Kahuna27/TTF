@@ -68,6 +68,9 @@
             line-height: 1.6;
             color: var(--dark);
             overflow-x: hidden;
+            min-height: 100svh;
+            display: flex;
+            flex-direction: column;
         }
         header {
             background: rgba(255, 255, 255, 0.95);
@@ -366,6 +369,7 @@
         footer a { color: var(--light); text-decoration: none; }
         footer a:hover { color: #A5D6A7; }
 
+        main { flex: 1 0 auto; display: flex; flex-direction: column; }
         .action-bar { display: none; }
         @media (max-width: 768px) {
             .action-bar {
@@ -383,7 +387,8 @@
                 background: #2E7D32; color: #fff; font-size: 1rem; flex-direction: row;
             }
             .action-bar svg { width: 18px; height: 18px; fill: currentColor; }
-            body { padding-bottom: calc(56px + env(safe-area-inset-bottom)); }
+            body { padding-bottom: calc(57px + env(safe-area-inset-bottom, 0px)); }
+            footer { padding: 1.15rem 1.25rem; }
             .gallery-overlay {
                 opacity: 1 !important;
                 background: linear-gradient(to top, rgba(10,10,10,0.85), transparent 70%) !important;

@@ -2,12 +2,7 @@ node_modules/
 package.json
 package-lock.json
 *.log
-
 screenshots/
 lighthouse/
 *.lighthouse*
-.tmp/
-screenshots/
-lighthouse/
-*.lighthouse.*
 .tmp/
