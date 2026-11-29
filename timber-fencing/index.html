@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preload" as="image" href="/images/hero/T1-800.webp" imagesrcset="/images/hero/T1-640.webp 640w, /images/hero/T1-800.webp 800w, /images/hero/T1-1200.webp 1200w, /images/T1.webp 1600w" imagesizes="100vw" fetchpriority="high">
+    <link rel="preload" as="image" media="(max-width: 768px)" href="/images/hero/T1-800.webp" imagesrcset="/images/hero/T1-640.webp 640w, /images/hero/T1-800.webp 800w" imagesizes="100vw" fetchpriority="high">
+    <link rel="preload" as="image" media="(min-width: 769px)" href="/images/T1.webp" fetchpriority="high">
     <title>Timber Fencing Sunshine Coast | Timbertop Fencing</title>
     <meta name="description" content="Hardwood and pine paling fences on the Sunshine Coast and hinterland. Built to last. Provisional quote within 1 business day.">
     <link rel="canonical" href="https://www.timbertopfencing.com.au/timber-fencing">
@@ -183,6 +184,18 @@
             padding: 7rem 1.25rem 3rem; display: flex; align-items: flex-end; justify-content: center;
             color: #fff; text-align: center; overflow: hidden;
         }
+
+        .hero > picture { display: block; width: 100%; }
+        @media (min-width: 769px) {
+            .hero > picture {
+                position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2;
+            }
+            .hero > picture .hero-img {
+                position: absolute; inset: 0; width: 100%; height: 100%;
+                aspect-ratio: auto; object-fit: cover; z-index: 0;
+            }
+        }
+
         /* Mobile-first hero image (LCP): in-flow 4:3 by default */
         .hero-img {
             position: relative; display: block; width: 100%; height: auto;
@@ -522,10 +535,13 @@
     
 <main id="main">
 <section class="hero hero-t1 hero-service">
-        <img class="hero-img" src="/images/hero/T1-1200.webp"
-             srcset="/images/hero/T1-640.webp 640w, /images/hero/T1-800.webp 800w, /images/hero/T1-1200.webp 1200w, /images/T1.webp 1600w"
-             sizes="100vw" width="1600" height="1200" alt="Hardwood posts with butted pine palings, sleepers and capping"
+        <picture>
+        <source media="(min-width: 769px)" srcset="/images/T1.webp" width="1600" height="778">
+        <img class="hero-img" src="/images/hero/T1-800.webp"
+             srcset="/images/hero/T1-640.webp 640w, /images/hero/T1-800.webp 800w"
+             sizes="100vw" width="800" height="600" alt="Hardwood posts with butted pine palings, sleepers and capping"
              fetchpriority="high">
+        </picture>
         <div class="hero-content">
             <p class="eyebrow">Sunshine Coast &amp; hinterland</p>
             <h1>Timber fencing on the Sunshine Coast</h1>
