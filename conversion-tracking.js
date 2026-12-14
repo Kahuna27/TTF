@@ -109,7 +109,8 @@ function fireConversion(conversionLabel, userData, callback) {
 }
 
 /**
- * Handle form submission with AJAX and conversion tracking
+ * Handle form submission with AJAX and conversion tracking.
+ * Conversion fires only after Formspree returns response.ok (not on button click).
  */
 function handleFormSubmit(event) {
   event.preventDefault();
@@ -134,6 +135,11 @@ function handleFormSubmit(event) {
   const existingError = form.querySelector('.form-error-message');
   if (existingError) {
     existingError.remove();
+  }
+
+  // Refresh first-party attribution hidden fields immediately before FormData is built
+  if (window.TTFAttribution && typeof window.TTFAttribution.applyAttributionToForm === 'function') {
+    window.TTFAttribution.applyAttributionToForm(form);
   }
   
   const formData = new FormData(form);
